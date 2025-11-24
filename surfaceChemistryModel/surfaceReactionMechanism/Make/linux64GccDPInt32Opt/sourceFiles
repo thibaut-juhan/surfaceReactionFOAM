@@ -1,0 +1,5 @@
+SOURCE = \
+basicSurfaceReactionMechanism/basicSurfaceReactionMechanism.C \
+LangmuirHinshelwoodMechanism/LangmuirHinshelwoodMechanism.C \
+
+# sources

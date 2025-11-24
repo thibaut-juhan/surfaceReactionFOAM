@@ -1,0 +1,4 @@
+basicSurfaceReactionMechanism/basicSurfaceReactionMechanism.C
+LangmuirHinshelwoodMechanism/LangmuirHinshelwoodMechanism.C
+
+LIB = $(FOAM_USER_LIBBIN)/libSurfaceChemistryMechanism

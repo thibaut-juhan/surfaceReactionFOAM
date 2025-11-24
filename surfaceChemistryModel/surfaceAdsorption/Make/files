@@ -1,0 +1,5 @@
+basicSurfaceAdsorption/basicSurfaceAdsorption.C
+competitiveLangmuirAdsorption/competitiveLangmuir.C
+LangmuirAdsorption/LangmuirAdsorption.C
+
+LIB = $(FOAM_USER_LIBBIN)/libSurfaceChemistryAdsorption

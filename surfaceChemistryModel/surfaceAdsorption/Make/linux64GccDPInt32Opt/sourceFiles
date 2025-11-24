@@ -1,0 +1,6 @@
+SOURCE = \
+basicSurfaceAdsorption/basicSurfaceAdsorption.C \
+competitiveLangmuirAdsorption/competitiveLangmuir.C \
+LangmuirAdsorption/LangmuirAdsorption.C \
+
+# sources
